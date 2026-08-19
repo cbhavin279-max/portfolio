@@ -14,7 +14,7 @@ DESCRIPTION = """
 I design and develop modern, responsive and user-friendly websites
 using Python, HTML, CSS, JavaScript and React.
 """
-LINKEDIN = "https://www.linkedin.com/in/bhavin-chauhan"
+LINKEDIN = "www.linkedin.com/in/bhavin-chauhan-a266763b2"
 EMAIL = "cbhavin279@gmail.com"
 # =====================
 
